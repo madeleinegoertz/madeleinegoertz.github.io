@@ -17,6 +17,7 @@ Here is my [CV](/assets/mgoertz-cv-web.pdf). My email address is [m.goertz@berke
 
 ## 2027
 
+- July 15-16: giving a talk at [Computational Algebraic Geometry: In Memory of Martin Helmer](https://nvillami.github.io/MartinHelmer/) on the logarithmic A-discriminant in Swansea, Wales.
 - February 8-April 9: participating in the [ICERM Semester Program on Metric Algebraic Geometry: Going Global](https://icerm.brown.edu/program/semester_program/sp-s27) in Providence, RI.
 
 ## 2026
