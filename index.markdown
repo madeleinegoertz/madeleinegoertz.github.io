@@ -22,6 +22,7 @@ Here is my [CV](/assets/mgoertz-cv-web.pdf). My email address is [m.goertz@berke
 ## 2026
 
 - December 8: giving a talk in the [UC Berkeley Commutative Algebra & Algebraic Geometry Seminar](https://eisenbud.github.io/deSeminar/Fall2026.html) on the logarithmic A-discriminant.
+- November 20: passed my qualifying exam in Algebraic Geometry, Distance Optimization, and Commutative Algebra. Here is my [exam syllabus](/assets/QE_syllabus_mgoertz.pdf).
 - September 9: gave a talk in the [SFSU Algebra, Geometry, and Combinatorics Seminar](https://sites.google.com/view/sfsuagc/fall-2026?authuser=0) on the linear optimization degrees of varieties. [Here are my slides](/assets/lo-degrees-talk-sfsu.pdf).
 - July 22: gave a talk in the Nonlinear Algebra seminar of the MPI MiS on the "Linear Programming Degree." [Here are my slides](/assets/lo-degree-talk.pdf).
 - June 9-11: attended the workshop: [An Invitation to Analytics Combinatorics](https://www.mis.mpg.de/events/series/an-invitation-to-analytic-combinatorics) at the MPI MiS.
