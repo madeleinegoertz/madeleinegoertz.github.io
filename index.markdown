@@ -22,10 +22,10 @@ Here is my [CV](/assets/mgoertz-cv-web.pdf). My email address is [m.goertz@berke
 
 ## 2026
 
-- December 8: giving a talk in the [UC Berkeley Commutative Algebra & Algebraic Geometry Seminar](https://events.berkeley.edu/math/event/340447-commutative-algebra-and-algebraic-geometry-seminar) on the Logarithmic A-discriminant.
+- December 8: gave a talk in the [UC Berkeley Commutative Algebra & Algebraic Geometry Seminar](https://events.berkeley.edu/math/event/340447-commutative-algebra-and-algebraic-geometry-seminar) on the Logarithmic A-discriminant.
 - November 20: passed my qualifying exam in Algebraic Geometry, Distance Optimization, and Commutative Algebra. Here is my [exam syllabus](/assets/QE_syllabus_mgoertz.pdf).
-- September 9: gave a talk in the [SFSU Algebra, Geometry, and Combinatorics Seminar](https://sites.google.com/view/sfsuagc/fall-2026?authuser=0) on the linear optimization degrees of varieties. [Here are my slides](/assets/lo-degrees-talk-sfsu.pdf).
-- July 22: gave a talk in the Nonlinear Algebra seminar of the MPI MiS on the "Linear Programming Degree." [Here are my slides](/assets/lo-degree-talk.pdf).
+- September 9: gave a talk in the [SFSU Algebra, Geometry, and Combinatorics Seminar](https://sites.google.com/view/sfsuagc/fall-2026?authuser=0) on the linear optimization degrees of varieties. 
+- July 22: gave a talk in the Nonlinear Algebra seminar of the MPI MiS on the "Linear Programming Degree." 
 - June 9-11: attended the workshop: [An Invitation to Analytics Combinatorics](https://www.mis.mpg.de/events/series/an-invitation-to-analytic-combinatorics) at the MPI MiS.
 - May 22-July 31: visited the [Nonlinear Algebra Group](https://www.mis.mpg.de/nonlinear-algebra) of the [MPI MiS](https://www.mis.mpg.de/).
 - May 18-22: presented at [Fun with Algorithms conference in Porquerolles, France](https://fun2026.limos.fr/) on my work with Aaron Williams about the Quaternary Gray code and Ziggu puzzles. [Read more here](https://drops.dagstuhl.de/entities/document/10.4230/LIPIcs.FUN.2026.22).
@@ -37,11 +37,12 @@ Here is my [CV](/assets/mgoertz-cv-web.pdf). My email address is [m.goertz@berke
 
 ### Preprints
 
+- Linear Optimization Degrees of Varieties. [arXiv:2612.32434](https://arxiv.org/abs/2612.32434).
 - The Logarithmic A-Discriminant (with [Bernd Sturmfels](https://math.berkeley.edu/~bernd/) and [Simon Telen](https://sites.google.com/view/simontelen/home-page)). [arXiv:2610.29204](https://arxiv.org/abs/2610.29204). Supplemental code available at [Zenodo](https://zenodo.org/records/23173136).
-- The Stack of Triangles Up to Similarity (with [Eric Brussel](https://math.calpoly.edu/eric-brussel), Elijah Guptill, & Kelly Lyle). [arXiv:2408.07792](http://arxiv.org/abs/2408.07792). (under review).
 
 ### Journal Articles
 
+- A Smooth Compactification of Similarity Classes of Triangles (with [Eric Brussel](https://math.calpoly.edu/eric-brussel), [Elijah Guptill](https://math.osu.edu/people/guptill.2), & Kelly Lyle). [arXiv:2408.07792](http://arxiv.org/abs/2408.07792). (accepted to *Algebraic & Geometric Topology*).
 - The Torus of Triangles (with [Eric Brussel](https://math.calpoly.edu/eric-brussel)). Involve, a Journal of Mathematics, 19 no. 4 (2026) 575–591. [10.2140/involve.2026.19.575](https://msp.org/involve/2026/19-4/p03.xhtml).
 
 ### Conference Proceedings
@@ -51,7 +52,7 @@ Here is my [CV](/assets/mgoertz-cv-web.pdf). My email address is [m.goertz@berke
 
 ## Posters
 
-- [Three Moduli Spaces of Triangles](assets/moduli-poster.pdf). (with [Eric Brussel](https://math.calpoly.edu/eric-brussel), Elijah Guptill, & Kelly Lyle).
+- [Three Moduli Spaces of Triangles](assets/moduli-poster.pdf). (with [Eric Brussel](https://math.calpoly.edu/eric-brussel), [Elijah Guptill](https://math.osu.edu/people/guptill.2), & Kelly Lyle).
 - [Poncelet Families and the Triangle of Triangles](assets/poncelet-poster.pdf). (with [Eric Brussel](https://math.calpoly.edu/eric-brussel)).
 
 ## Theses
